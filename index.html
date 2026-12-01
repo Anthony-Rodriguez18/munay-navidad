@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101d32">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>24 días de magia navideña para Munay</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@400;500;600;700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="sorpresas.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="scene-night">
+
+    <div id="estrellas" aria-hidden="true"></div>
+    <div id="nieve" aria-hidden="true"></div>
+
+    <div class="guirnalda" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path id="cable"
+                  d="M -20 0 Q 180 140 360 20
+                     Q 540 140 720 20
+                     Q 900 140 1080 20
+                     Q 1260 140 1460 0"
+                  fill="none"
+                  stroke="#344d43"
+                  stroke-width="3"/>
+            <g id="bombillas"></g>
+        </svg>
+    </div>
+
+    <main class="contenedor">
+
+        <header class="cabecera">
+
+            <p class="etiqueta">✦ DICIEMBRE 2026 ✦</p>
+
+            <h1>
+                24 días de magia navideña
+                <span>para Munay</span>
+            </h1>
+
+            <p class="dedicatoria">
+                Porque esperar la Navidad es mucho más
+                bonito cuando es contigo.
+            </p>
+
+            <div class="informacion">
+                <span id="fecha-actual"></span>
+                <span>
+                    <strong id="cantidad-abiertas">0</strong>
+                    de 24 abiertas
+                </span>
+            </div>
+
+            <div class="progreso" role="progressbar"
+                 aria-label="Puertas abiertas"
+                 aria-valuemin="0" aria-valuemax="24"
+                 aria-valuenow="0">
+                <div id="barra-progreso"></div>
+            </div>
+
+            <p class="instruccion">
+                Una pequeña sorpresa te espera cada día.
+            </p>
+
+        </header>
+
+        <section id="calendario"
+                 class="calendario"
+                 aria-label="Calendario de Adviento">
+        </section>
+
+        <div class="leyenda">
+            <span><i class="punto disponible"></i> Disponible</span>
+            <span><i class="punto abierta"></i> Abierta</span>
+            <span><i class="punto bloqueada"></i> Por descubrir</span>
+        </div>
+
+        <footer>
+            <p class="adorno">───── ✦ ─────</p>
+            <p>Una sorpresa cada día, un motivo más para sonreír.</p>
+            <p class="firma">Hecho con amor, especialmente para ti.</p>
+            <p class="corazon">♡</p>
+            <small>DICIEMBRE 2026 · TÚ Y YO</small>
+        </footer>
+
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <div id="confeti" aria-hidden="true"></div>
+
+    <dialog id="modal" aria-labelledby="modal-titulo">
+
+        <div class="modal-contenido">
+
+            <button id="cerrar-modal" class="cerrar"
+                    aria-label="Cerrar sorpresa">×</button>
+
+            <div class="adorno">✧ ✦ ✧</div>
+
+            <p id="modal-fecha"></p>
+            <span id="modal-tipo"></span>
+
+            <h2 id="modal-titulo"></h2>
+
+            <div class="marco-imagen">
+                <div id="placeholder">
+                    <span id="placeholder-icono">💌</span>
+                    <p>Un pequeño detalle para ti</p>
+                </div>
+                <img id="modal-imagen" alt="" hidden>
+            </div>
+
+            <p id="modal-mensaje"></p>
+
+            <div id="modal-pista" hidden>
+                <strong>✦ Una pequeña pista</strong>
+                <p id="pista-texto"></p>
+            </div>
+
+            <div id="modal-enlaces" hidden></div>
+
+            <button id="guardar-modal" class="boton">
+                Guardar este momento ♡
+            </button>
+
+            <p class="firma-modal">Con todo mi amor, para Munay.</p>
+
+        </div>
+
+    </dialog>
+
+</body>
+</html>
