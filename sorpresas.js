@@ -14,7 +14,7 @@ const diasAdviento = [
         "titulo": "El comienzo de algo dulce 🍫",
         "tipo": "regalo",
         "mensaje": "Holiii, mi amorrr. ❤️\n\nEste diciembre quería hacer algo diferente para ti. Por eso preparé este calendariito de Adviento, donde cada día tendrás una pequeña sorpresita.\n\nHoy empezamos con un chocolatito para endulzar tu día, aunque tú ya eres bastante dulce. 🍫🥺\n\nEspero poder sacarte una sonrisita cada día hasta Navidad. Te amoooo, mi Munay. ❤️",
-        "imagenUrl": "",
+        "imagenUrl": "https://fantasticsweet.cl/wp-content/uploads/2026/08/FSCH0134-sublime-clasico.png",
         "pista": "Hoy toca un chocolatito. Mañana será otra sorpresita. 🤭",
         "enlaces": []
     },
