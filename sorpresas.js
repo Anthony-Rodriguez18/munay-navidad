@@ -32,15 +32,22 @@ const diasAdviento = [
     },
 
     // ========== DIA 03 ==========
+    // ========== DIA 03 ==========
     {
         "dia": 3,
         "fechaTexto": "3 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
-        "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
-        "enlaces": []
+        "titulo": "Una Navidad de cuento de hadas 🩰🎀",
+        "tipo": "actividad",
+        "mensaje": "Holiii, mi princesa hermosa. 🥺💗\n\nHoy toca una peliculita de Barbie, porque mi niña también merece vivir la magia de la Navidad como toda una princesa. 🩰✨\n\nPrepara tu tacita de Hello Kitty, un chocolatito y una mantita para disfrutar de Barbie en el Cascanueces. 🎀☕🍫\n\nTe amoooo, mi Munay hermosa. ❤️\n\nCon mucho amor, tu Nini. 💗",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQxDo__dReIH-Bu2UTjgjolLzfioblEDOe_MVtfGzpGMlfEsj6K1C1W5Q&s=10",
+        "pista": "Una princesa, un cascanueces y un poquito de magia navideña. 🩰🎄",
+        "enlaces": [
+            {
+                "texto": "Ver nuestra peliculita de Barbie 🎀",
+                "url": "https://youtu.be/QxDReWilD4U",
+                "tipo": "youtube"
+            }
+        ]
     },
 
     // ========== DIA 04 ==========
