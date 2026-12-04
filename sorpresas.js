@@ -54,11 +54,11 @@ const diasAdviento = [
     {
         "dia": 4,
         "fechaTexto": "4 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un antojito para mi princesa 🧋",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi amorrr. ❤️\n\nHoy te ganaste un cuponcito válido por un Bubble Tea del sabor que tú quieras. 🧋💕\n\nPorque me encanta consentirte y compartir tus antojitos contigo.\n\nTe amoooo, mi Munay hermosa. 🥺❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1H2P0I0I6kbqCqxtnAE1JpwhoDZIji6wtT9maU0q0EuvPQOvFgnHl-jyn&s=10",
+        "pista": "Cupón válido por un Bubble Tea. Canjeable con tu Nini, sin fecha de vencimiento. 🤭💕",
         "enlaces": []
     },
 
@@ -66,24 +66,36 @@ const diasAdviento = [
     {
         "dia": 5,
         "fechaTexto": "5 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
-        "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
-        "enlaces": []
+        "titulo": "Boleros para mi Munay 🎶❤️",
+        "tipo": "actividad",
+        "mensaje": "Holiii, mi niña hermosa. 🥺❤️\n\nComo sé que te encantan los boleritos, quise prepararte una playlist especialmente para ti. 🎶\n\nEspero que disfrutes cada cancioncita y que cuando las escuches te acuerdes un poquito de tu Nini.\n\nAlgún día quiero bailar todos estos boleritos contigo, mi amorrr. 💃🏻❤️\n\nTe amoooo, mi Munay.",
+        "imagenUrl": "https://i.pinimg.com/736x/f5/01/aa/f501aaa5d63b8a475905e4bf1077a0e4.jpg",
+        "pista": "Unos boleritos para enamorarnos un poquito más. 🎶💕",
+        "enlaces": [
+            {
+                "texto": "Boleritos para mi princesa 🎧❤️",
+                "url": "https://open.spotify.com/playlist/2um4mkINg2UseLi480IIRk?si=03e6cb21d13141ab",
+                "tipo": "spotify"
+            }
+        ]
     },
 
     // ========== DIA 06 ==========
     {
         "dia": 6,
         "fechaTexto": "6 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Que nunca te falte música, mi amor 🎧💜",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
-        "enlaces": []
+        "mensaje": "Feliz segundo domingo de Adviento, mi amorrr. 🕯️💜\n\nHoy seguimos preparando nuestro corazón para recibir a Jesús y vivir nuestra primera Navidad juntos. Espero que Dios siga acompañándonos y bendiciendo nuestro amor. 🙏🏻❤️\n\nComo sé lo mucho que te gusta escuchar música, hoy quiero regalarte 6 meses de Spotify Premium para que disfrutes tus boleritos y todas tus canciones favoritas sin anuncios. 🎧🎶\n\nAhora podrás escuchar la playlist que te regalé ayer sin interrupciones. JAJAJA. 🤭\n\nTe amoooo, mi princesa hermosa.\n\nCon mucho amor, tu Nini. ❤️",
+        "imagenUrl": "https://i.pinimg.com/736x/40/b0/13/40b0136bb7faa71920cf44cdcf7e693c.jpg",
+        "pista": "6 meses llenos de musiquita para mi Munay. 🎁🎧",
+        "enlaces": [
+            {
+                "texto": "Abrir Spotify 💚",
+                "url": "https://open.spotify.com/",
+                "tipo": "spotify"
+            }
+        ]
     },
 
     // ========== DIA 07 ==========
