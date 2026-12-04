@@ -34,35 +34,30 @@ const $ = id => document.getElementById(id);
 // dia, columna, fila, ancho, alto, color, cinta
 
 const distribucion = [
-
-    [7,  1, 1, 1, 1, "azul",   false],
-    [19, 2, 1, 2, 1, "verde",  true],
-    [4,  4, 1, 1, 1, "crema",  false],
-    [18, 5, 1, 1, 2, "rojo",   true],
-    [1,  6, 1, 1, 1, "dorado", false],
-    [13, 7, 1, 1, 1, "azul",   false],
-    [9,  8, 1, 1, 1, "verde",  false],
-
-    [15, 1, 2, 1, 1, "rojo",   true],
-    [3,  2, 2, 1, 1, "crema",  false],
-    [22, 3, 2, 1, 1, "azul",   false],
-    [6,  4, 2, 1, 1, "dorado", false],
-    [11, 6, 2, 2, 1, "verde",  true],
-    [20, 8, 2, 1, 1, "crema",  false],
-
-    [2,  1, 3, 2, 1, "azul",   true],
-    [16, 3, 3, 1, 1, "verde",  false],
-    [8,  4, 3, 1, 1, "rojo",   false],
-    [24, 5, 3, 2, 2, "rojo",   true],
+    [7, 1, 1, 1, 1, "azul", false],
+    [19, 2, 1, 1, 1, "verde", false],
+    [4, 3, 1, 1, 1, "crema", false],
+    [18, 4, 1, 1, 2, "rojo", true],
+    [1, 5, 1, 1, 1, "dorado", false],
+    [13, 6, 1, 2, 1, "rosado", false],
+    [9, 8, 1, 1, 1, "verde", false],
+    [15, 1, 2, 1, 1, "rojo", true],
+    [3, 2, 2, 1, 1, "crema", false],
+    [22, 3, 2, 1, 1, "azul", false],
+    [6, 5, 2, 2, 1, "morado", false],
+    [11, 7, 2, 1, 1, "verde", false],
+    [8, 8, 2, 1, 1, "rojo", false],
+    [2, 1, 3, 2, 1, "azul", true],
+    [16, 3, 3, 1, 1, "verde", false],
+    [10, 4, 3, 1, 1, "dorado", false],
+    [24, 5, 3, 2, 2, "rojo", true],
     [12, 7, 3, 1, 1, "dorado", false],
-    [5,  8, 3, 1, 1, "azul",   false],
-
+    [5, 8, 3, 1, 1, "azul", false],
     [21, 1, 4, 1, 1, "dorado", true],
-    [10, 2, 4, 1, 1, "verde",  false],
-    [14, 3, 4, 1, 1, "crema",  false],
-    [17, 4, 4, 1, 1, "azul",   false],
-    [23, 7, 4, 2, 1, "verde",  true]
-
+    [14, 2, 4, 1, 1, "crema", false],
+    [17, 3, 4, 1, 1, "azul", false],
+    [23, 4, 4, 1, 1, "rojo", false],
+    [20, 7, 4, 2, 1, "morado", false]
 ];
 
 
@@ -225,6 +220,50 @@ function crearCalendario() {
         estado.className = "estado";
 
         puerta.append(numero, estado);
+
+        // Domingos especiales de Adviento.
+
+        if ([6, 13, 20].includes(dia)) {
+
+            puerta.classList.add("domingo-adviento");
+
+            const vela = document.createElement("span");
+
+            vela.className = "vela-adviento";
+            vela.textContent = "🕯️";
+            vela.setAttribute("aria-hidden", "true");
+
+            const etiqueta = document.createElement("span");
+
+            etiqueta.className = "etiqueta-adviento";
+
+            const domingos = {
+                6: "II ADVIENTO",
+                13: "III ADVIENTO",
+                20: "IV ADVIENTO"
+            };
+
+            etiqueta.textContent = domingos[dia];
+
+            puerta.append(vela, etiqueta);
+        }
+
+        // Aniversario de Munay y Nini.
+
+        if (dia === 23) {
+
+            puerta.classList.add("aniversario");
+
+            const corazon = document.createElement("span");
+
+            corazon.className = "corazon-aniversario";
+            corazon.textContent = "♡";
+            corazon.setAttribute("aria-hidden", "true");
+
+            puerta.appendChild(corazon);
+        }
+
+
 
         puerta.addEventListener("click", () => abrirPuerta(dia, puerta));
 

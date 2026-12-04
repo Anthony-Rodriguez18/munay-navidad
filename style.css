@@ -1116,3 +1116,401 @@ footer small {
 .enlace-regalo {
     background: #9d763c;
 }
+
+/* =========================================
+   DOMINGOS ESPECIALES DE ADVIENTO
+========================================= */
+
+.color-morado {
+    --color: #745686;
+    --numero: #fff5e5;
+}
+
+.color-rosado {
+    --color: #c47796;
+    --numero: #fff5e5;
+}
+
+/* Marco dorado de los domingos */
+
+.domingo-adviento {
+    box-shadow:
+        0 0 0 1px #e8c585,
+        0 0 18px #e8c58525;
+}
+
+.domingo-adviento .hoja::before {
+    border-color: #e8c585;
+    opacity: .85;
+}
+
+/* Numero de la puerta */
+
+.domingo-adviento .numero {
+    font-size: clamp(30px, 4vw, 55px);
+    transform: translateY(3px);
+}
+
+/* Vela decorativa */
+
+.vela-adviento {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 3;
+
+    font-size: clamp(14px, 2vw, 25px);
+
+    pointer-events: none;
+
+    animation: luz-adviento 3s ease-in-out infinite alternate;
+}
+
+@keyframes luz-adviento {
+
+    from {
+        filter: drop-shadow(0 0 2px #ffd166);
+    }
+
+    to {
+        filter: drop-shadow(0 0 9px #ffd166);
+    }
+
+}
+
+/* Etiqueta del domingo */
+
+.etiqueta-adviento {
+    position: absolute;
+    bottom: 9%;
+    left: 0;
+    right: 0;
+
+    z-index: 3;
+
+    color: #fff1d5;
+
+    font-size: clamp(7px, .9vw, 11px);
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    pointer-events: none;
+}
+
+/* Domingo Gaudete */
+
+.puerta[data-dia="13"] .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #d58fa9,
+        #ad577a
+    );
+}
+
+/* Domingos morados */
+
+.puerta[data-dia="6"] .hoja,
+.puerta[data-dia="20"] .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #9072a2,
+        #624575
+    );
+}
+
+/* Ocultar decoraciones durante la apertura
+   y cuando se conviertan en recuerdos. */
+
+.puerta.abierta .vela-adviento,
+.puerta.abierta .etiqueta-adviento,
+.puerta.descubierta .vela-adviento,
+.puerta.descubierta .etiqueta-adviento {
+    display: none;
+}
+
+/* =========================================
+   DIA 23: NUESTRO ANIVERSARIO
+========================================= */
+
+.aniversario .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #c35c77,
+        #a13854
+    );
+}
+
+.corazon-aniversario {
+    position: absolute;
+
+    bottom: 5%;
+    left: 0;
+    right: 0;
+
+    z-index: 3;
+
+    font-size: 22px;
+    color: #ffd5e3;
+
+    pointer-events: none;
+
+    animation: latido-aniversario 2s ease-in-out infinite;
+}
+
+@keyframes latido-aniversario {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+
+}
+
+.puerta.abierta .corazon-aniversario,
+.puerta.descubierta .corazon-aniversario {
+    display: none;
+}
+
+/* =========================================
+   ADAPTACION A CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .domingo-adviento .numero {
+        font-size: 32px;
+    }
+
+    .vela-adviento {
+        font-size: 16px;
+        top: 3%;
+    }
+
+    .etiqueta-adviento {
+        font-size: 8px;
+        letter-spacing: 1px;
+        bottom: 7%;
+    }
+
+    .corazon-aniversario {
+        font-size: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .vela-adviento,
+    .corazon-aniversario {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================
+   DOMINGOS ESPECIALES DE ADVIENTO
+========================================= */
+
+.color-morado {
+    --color: #745686;
+    --numero: #fff5e5;
+}
+
+.color-rosado {
+    --color: #c47796;
+    --numero: #fff5e5;
+}
+
+/* Marco dorado de los domingos */
+
+.domingo-adviento {
+    box-shadow:
+        0 0 0 1px #e8c585,
+        0 0 18px #e8c58525;
+}
+
+.domingo-adviento .hoja::before {
+    border-color: #e8c585;
+    opacity: .85;
+}
+
+/* Numero de la puerta */
+
+.domingo-adviento .numero {
+    font-size: clamp(30px, 4vw, 55px);
+    transform: translateY(3px);
+}
+
+/* Vela decorativa */
+
+.vela-adviento {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 3;
+
+    font-size: clamp(14px, 2vw, 25px);
+
+    pointer-events: none;
+
+    animation: luz-adviento 3s ease-in-out infinite alternate;
+}
+
+@keyframes luz-adviento {
+
+    from {
+        filter: drop-shadow(0 0 2px #ffd166);
+    }
+
+    to {
+        filter: drop-shadow(0 0 9px #ffd166);
+    }
+
+}
+
+/* Etiqueta del domingo */
+
+.etiqueta-adviento {
+    position: absolute;
+    bottom: 9%;
+    left: 0;
+    right: 0;
+
+    z-index: 3;
+
+    color: #fff1d5;
+
+    font-size: clamp(7px, .9vw, 11px);
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    pointer-events: none;
+}
+
+/* Domingo Gaudete */
+
+.puerta[data-dia="13"] .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #d58fa9,
+        #ad577a
+    );
+}
+
+/* Domingos morados */
+
+.puerta[data-dia="6"] .hoja,
+.puerta[data-dia="20"] .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #9072a2,
+        #624575
+    );
+}
+
+/* Ocultar decoraciones durante la apertura
+   y cuando se conviertan en recuerdos. */
+
+.puerta.abierta .vela-adviento,
+.puerta.abierta .etiqueta-adviento,
+.puerta.descubierta .vela-adviento,
+.puerta.descubierta .etiqueta-adviento {
+    display: none;
+}
+
+/* =========================================
+   DIA 23: NUESTRO ANIVERSARIO
+========================================= */
+
+.aniversario .hoja {
+    background-image: linear-gradient(
+        145deg,
+        #c35c77,
+        #a13854
+    );
+}
+
+.corazon-aniversario {
+    position: absolute;
+
+    bottom: 5%;
+    left: 0;
+    right: 0;
+
+    z-index: 3;
+
+    font-size: 22px;
+    color: #ffd5e3;
+
+    pointer-events: none;
+
+    animation: latido-aniversario 2s ease-in-out infinite;
+}
+
+@keyframes latido-aniversario {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+
+}
+
+.puerta.abierta .corazon-aniversario,
+.puerta.descubierta .corazon-aniversario {
+    display: none;
+}
+
+/* =========================================
+   ADAPTACION A CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .domingo-adviento .numero {
+        font-size: 32px;
+    }
+
+    .vela-adviento {
+        font-size: 16px;
+        top: 3%;
+    }
+
+    .etiqueta-adviento {
+        font-size: 8px;
+        letter-spacing: 1px;
+        bottom: 7%;
+    }
+
+    .corazon-aniversario {
+        font-size: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .vela-adviento,
+    .corazon-aniversario {
+        animation: none;
+    }
+
+}
+
