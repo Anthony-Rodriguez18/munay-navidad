@@ -6,7 +6,6 @@
 // ============================================
 
 const diasAdviento = [
-
     // ========== DIA 01 ==========
     {
         "dia": 1,
@@ -31,7 +30,6 @@ const diasAdviento = [
         "enlaces": []
     },
 
-    // ========== DIA 03 ==========
     // ========== DIA 03 ==========
     {
         "dia": 3,
@@ -102,11 +100,11 @@ const diasAdviento = [
     {
         "dia": 7,
         "fechaTexto": "7 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Porque la vida también es azul 💙",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi amorrr. 💙\n\nPorque la vida también es azul. JAJAJA. 🤭\n\nHoy toca un antojito para mi princesa hermosa: unos Cheetos azules.\n\nMe encanta consentirte con esas cositas que te gustan, mi niña hermosa.\n\nTe amoooo, mi Munay. 💙",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCck5rsGxpfgY4OCZYC_UrIRjLjNmNv904Wt2ezO6ioIfkbSieph9dzLI&s=10",
+        "pista": "Porque la vida también es azul. 💙",
         "enlaces": []
     },
 
@@ -114,11 +112,11 @@ const diasAdviento = [
     {
         "dia": 8,
         "fechaTexto": "8 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un dulcecito para mi dulce amor 🍫",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi princesa hermosa. 🥺❤️\n\nHoy quería endulzarte un poquito el día con unos chocolatitos Ferrero. 🍫💕\n\nAunque ningún chocolatito podría ser tan dulce como mi Munay hermosa. JAJAJA. 🤭\n\nEspero que los disfrutes muchísimo, mi amorrr.\n\nTe amoooo. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS37IyFSMcnIFjJwGLHbiBog4-9lrQqcaaEZRxRqXwQ_EPZNsrNEw0BLn5t&s=10",
+        "pista": "Unos chocolatitos para mi niña hermosa. 🍫",
         "enlaces": []
     },
 
@@ -126,11 +124,11 @@ const diasAdviento = [
     {
         "dia": 9,
         "fechaTexto": "9 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
-        "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "titulo": "Una misión para mi Munay curiosita 🧩",
+        "tipo": "actividad",
+        "mensaje": "Holiii, mi amorrr. ❤️\n\nHoy tengo una pequeña misión para ti. He preparado un pupiletras navideño especialmente para mi princesa. 🎄💕\n\nTendrás que encontrar todas las palabritas escondidas.\n\nA ver qué tan curiosita es mi Munay. JAJAJA. 🤭\n\nEspero que te diviertas muchísimo resolviéndolo.\n\nTe amoooo, mi niña hermosa. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMgoeIEyrSCy73YkK31mPpBrfYmnQtke-Fjsu--rTOfXPAZkuf8Fpb_3Cl&s=10",
+        "pista": "Una pequeña misión navideña preparada por tu Nini. 🧩",
         "enlaces": []
     },
 
@@ -138,11 +136,11 @@ const diasAdviento = [
     {
         "dia": 10,
         "fechaTexto": "10 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un heladito para mi princesa 🍦",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi niña hermosa. 🥺❤️\n\nHoy te ganaste un cuponcito válido por un heladito del sabor que tú quieras. 🍦💕\n\nPorque siempre hay una buena excusa para compartir un antojito juntitos.\n\nEspero que disfrutemos de muchos heladitos más, mi amorrr.\n\nTe amoooo, mi Munay. ❤️",
+        "imagenUrl": "https://media.falabella.com/tottusPE/43150882_1/w=1500,h=1500,fit=cover",
+        "pista": "Cupón válido por un heladito. Canjeable con tu Nini, sin vencimiento. 🍦",
         "enlaces": []
     },
 
@@ -150,11 +148,11 @@ const diasAdviento = [
     {
         "dia": 11,
         "fechaTexto": "11 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un crepecito para mi amorrr 🥞",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi princesa hermosa. ❤️\n\nHoy tenemos otro antojito para compartir juntitos. 🤭💕\n\nTe ganaste un cuponcito válido por un crepe del sabor que más te guste.\n\nMe encanta compartir estos pequeños momentos contigo, mi niña hermosa.\n\nTe amoooo muchísimo. 🥺❤️",
+        "imagenUrl": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043134375398/original/gUqfUeDXEbyggoBznUu3TWsLrUm4CZiAPQ.png?1596636458",
+        "pista": "Cupón válido por un crepe. Canjeable con tu Nini, sin vencimiento. 💕",
         "enlaces": []
     },
 
@@ -162,11 +160,11 @@ const diasAdviento = [
     {
         "dia": 12,
         "fechaTexto": "12 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Muchos Beijos para mi Munay 💋",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi amorrr. 🥺❤️\n\nHoy quiero regalarte muchos Beijos. Pero esta vez son gomitas. JAJAJA. 🤭💋\n\nAunque también tienes todos los besitos de tu Nini cuando quieras.\n\nEspero que disfrutes tus gomitas, mi princesa hermosa.\n\nTe amoooo y te mando muchísimos besitos. ❤️",
+        "imagenUrl": "https://http2.mlstatic.com/D_NQ_NP_979666-MLA80858414935_112024-O.webp",
+        "pista": "Unos besitos dulces y muchos besitos de tu Nini. 💋",
         "enlaces": []
     },
 
@@ -174,11 +172,11 @@ const diasAdviento = [
     {
         "dia": 13,
         "fechaTexto": "13 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Florecitas para mi alegría más bonita 🌷",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Feliz tercer domingo de Adviento, mi amorrr. 🕯️🩷\n\nHoy celebramos el domingo Gaudete, el domingo de la alegría, porque cada vez está más cerca el nacimiento de Jesús.\n\nQuise regalarte unas florecitas rosadas por este día tan especial y porque tú también eres una de las alegrías más bonitas que Dios ha puesto en mi vida. 🌷\n\nMe hace muy feliz saber que falta poquito para celebrar nuestros 11 meses y vivir nuestra primera Navidad juntos.\n\nEspero que sigamos preparando nuestro corazón para recibir a Jesús y que Él siempre acompañe nuestro amor.\n\nTe amoooo muchísimo, mi Munay hermosa. 🥺🩷\n\nCon mucho amor, tu Nini.",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbXmzESLPNPxWH5mdEi7uCgJRCTT1tjdsJT1aQgWPMwoty60_OycvfRsSS&s=10",
+        "pista": "Florecitas rosadas por el domingo de la alegría. 🌷🕯️",
         "enlaces": []
     },
 
@@ -313,5 +311,4 @@ const diasAdviento = [
         "pista": "",
         "enlaces": []
     }
-
 ];
