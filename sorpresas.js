@@ -184,11 +184,11 @@ const diasAdviento = [
     {
         "dia": 14,
         "fechaTexto": "14 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "14 notitas de amor para mi Munay 💌",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi princesa hermosa. 🥺❤️\n\nComo hoy es 14, quería aprovechar para regalarte 14 notitas llenas de muchísimo amor.\n\nCada una guarda un pedacito de lo que siento por ti, de lo bonito que vivimos y de lo feliz que me hace tenerte en mi vida. 💌\n\nEspero que puedas guardarlas y volver a leerlas cada vez que extrañes a tu Nini.\n\nTe amoooo, mi Valentín de todos los días. ❤️",
+        "imagenUrl": "https://i.pinimg.com/474x/0f/c3/03/0fc3030b9552869cd9af283d34b45b95.jpg",
+        "pista": "14 notitas, mucho amor y una sola destinataria: tú. 💌",
         "enlaces": []
     },
 
@@ -196,11 +196,11 @@ const diasAdviento = [
     {
         "dia": 15,
         "fechaTexto": "15 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un taquito para mi amorrr 🌮",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi Munay hermosa. ❤️\n\nHoy tenemos otro antojito para compartir juntitos.\n\nTe ganaste un cuponcito válido por un taquito del sabor que tú quieras. 🌮💕\n\nMe encanta tener pequeñas excusas para salir, comer algo rico y pasar tiempo contigo.\n\nTe amoooo, mi princesa hermosa. 🤭❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6qstUB4Y_Y17ngXOVaUIKjLM6DAy1_l7dW5Li4fa4sQ&s=10",
+        "pista": "Vale por un taco. Canjeable con tu Nini, sin vencimiento. 🌮",
         "enlaces": []
     },
 
@@ -208,11 +208,11 @@ const diasAdviento = [
     {
         "dia": 16,
         "fechaTexto": "16 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Tú llenas mi vida de colores 🎨",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi amor bonito. 🥺❤️\n\nSé cuánto te gusta pintar y crear cositas bonitas, así que hoy quiero regalarte un set de plumoncitos. 🎨🌈\n\nEspero que disfrutes cada color y que nunca dejes de hacer esas pequeñas cosas que te hacen feliz.\n\nGracias por ponerle tantos colores a mi vida.\n\nTe amoooo, mi artista favorita. 💕",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShOGfTy5PzPcP-9Epon-FKh6HeNHLKq1Wy9ym1bXMrnw&s=10",
+        "pista": "Guarda tus plumoncitos, mañana los necesitarás. 🤭🎨",
         "enlaces": []
     },
 
@@ -220,11 +220,11 @@ const diasAdviento = [
     {
         "dia": 17,
         "fechaTexto": "17 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Coloreando mi mundo 🎀",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi princesa hermosa. ❤️\n\n¿Te acuerdas de los plumoncitos que te regalé? Hoy quiero darte algo especial para que puedas utilizarlos.\n\nUn cuadernillo para colorear preparado especialmente para mi Munay. 🎨💕\n\nEspero que disfrutes cada dibujito y que puedas llenarlo de todos tus colores favoritos.\n\nGracias por ponerle un poco más de color a mi vida y espero que nuestra primera Navidad tenga mucho color.\n\nTe amoooo, mi niña hermosa. ❤️",
+        "imagenUrl": "https://img.magnific.com/vector-premium/paginas-colorear-disenos-creativos-diarios-cuadernos-personales_579306-29233.jpg?semt=ais_hybrid&w=740&q=80",
+        "pista": "Un cuadernillo hecho con mucho amor por tu Nini. 🎀",
         "enlaces": []
     },
 
@@ -232,11 +232,11 @@ const diasAdviento = [
     {
         "dia": 18,
         "fechaTexto": "18 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
-        "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "titulo": "Una noche llena de lucecitas 🌃❤️",
+        "tipo": "actividad",
+        "mensaje": "Holiii, mi amorrr. ❤️\n\nHoy quiero regalarte un momento para nosotros.\n\nUna salida nocturna para caminar juntitos, disfrutar de las lucecitas de la ciudad y tomarnos muchísimas fotitos. 🌃📸\n\nQuiero guardar esos pequeños momentos que hacen tan bonita nuestra primera Navidad juntos.\n\nPorque mi lugar favorito siempre será donde estés tú.\n\nTe amoooo, mi Munay hermosa. 💕",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0cCCp4DXi5eHdygrjh3h-QA6dgns9SMC9blOeqio9ZxjzeGO0qvksGJdf&s=10",
+        "pista": "Una salida nocturna, muchos abracitos y fotitos juntos. 📸",
         "enlaces": []
     },
 
@@ -244,11 +244,11 @@ const diasAdviento = [
     {
         "dia": 19,
         "fechaTexto": "19 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Un mundo de stickers para mi princesa 🎀",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi niña hermosa. 🥺❤️\n\nComo sé cuánto te encanta Hello Kitty, hoy preparé unos stickers personalizados para ti. 🎀\n\nY como estamos en el día 19, también tendrás 19 stickers adicionales para decorar tus cositas.\n\nEspero que los disfrutes muchísimo y que puedas guardar algunos para tus próximos recuerdos.\n\nTe amoooo, mi Munay hermosa. 💕",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO7CjVPMrLv4DqXVnkRjuPbMtpIyNxh07MDvrWwviuDg&s=10",
+        "pista": "Muchos stickers para decorar el mundo de mi princesa. 🎀",
         "enlaces": []
     },
 
@@ -256,11 +256,11 @@ const diasAdviento = [
     {
         "dia": 20,
         "fechaTexto": "20 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Una Navidad abrigadita 🧦💜",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Feliz cuarto domingo de Adviento, mi amorrr. 🕯️💜\n\nYa falta muy poquito para celebrar el nacimiento de Jesús y nuestra primera Navidad juntos.\n\nEspero que sigamos preparando nuestro corazón con mucho amor, esperanza y alegría.\n\nHoy quiero regalarte unas mediecitas navideñas para mantener tus piecitos bien abrigaditos. 🧦🎄\n\nQue Dios siga bendiciendo nuestro amor y todos los momentos que compartimos.\n\nTe amoooo, mi Munay hermosa. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE_ulRrLlNA4wPSHiXBUjVVX5Vl5bc9MRyUEst-BqWrA&s=10",
+        "pista": "Un regalito para tus piecitos en esta Navidad. 🧦",
         "enlaces": []
     },
 
@@ -268,11 +268,11 @@ const diasAdviento = [
     {
         "dia": 21,
         "fechaTexto": "21 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Construyendo cositas bonitas 🧱🎀",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi princesa hermosa. ❤️\n\nHoy toca construir una cosita bonita, piecita por piecita.\n\nQuería regalarte un mini LEGO de una amiguita de Hello Kitty para tu pequeña colección. 🎀💕\n\nEspero que te diviertas armándolo y que cuando lo veas terminado te acuerdes un poquito de tu Nini.\n\nAsí como vamos construyendo cositas bonitas, espero que sigamos construyendo nuestra historia juntos.\n\nTe amoooo, mi amorrr. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvTV2JaiyeafQRqlgU6Q_8pp7KnxXpXeJo6HOI4KqraA&s=10",
+        "pista": "Una amiguita de Hello Kitty que tendrás que armar. 🎀",
         "enlaces": []
     },
 
@@ -280,11 +280,11 @@ const diasAdviento = [
     {
         "dia": 22,
         "fechaTexto": "22 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Tú eres mi pieza favorita 🧩❤️",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Holiii, mi Munay hermosa. 🥺❤️\n\n¿Te acuerdas de nuestra salida del día 18 y de todas las fotitos que nos tomamos juntos?\n\nQuería transformar uno de esos recuerdos en algo especial que podamos armar piecita por piecita. 🧩\n\nPor eso preparé un rompecabezas de 30 piezas con una ilustración de nuestra fotografía.\n\nAsí como cada pieza encuentra su lugar, contigo encontré el mío.\n\nEspero que sigamos armando nuestra historia, un recuerdo a la vez.\n\nTe amoooo, mi princesa hermosa. ❤️",
+        "imagenUrl": "https://img.magnific.com/vector-premium/ilustracion-icono-rompecabezas-colores-rojo-amarillo-verde-azul-vector-simple-aislado_888470-1004.jpg?semt=ais_hybrid&w=740&q=80",
+        "pista": "30 piecitas que guardan un pedacito de nuestra historia. 🧩",
         "enlaces": []
     },
 
@@ -292,11 +292,11 @@ const diasAdviento = [
     {
         "dia": 23,
         "fechaTexto": "23 de diciembre",
-        "titulo": "Una sorpresita para ti 🎁",
+        "titulo": "Once meses eligiéndote 💐🍫",
         "tipo": "regalo",
-        "mensaje": "Estoy preparando algo bonito para ti, mi amor. 🥺❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Felices 11 meses, mi amorrr. 🥺❤️\n\nHoy celebramos juntos un mes más de nuestra historia y quería regalarte un ramito de flores eternas, para que siempre tengas un recuerdito de nuestro amor. 💐\n\nPero como siempre hay una ocasión para endulzar nuestros días, también te mereces unos chocolatitos Ferrero. 🍫🤭\n\nGracias por todos los momentos que hemos compartido desde aquel 23 de enero.\n\nMe hace mucha ilusión seguir creando recuerdos contigo y celebrar mañana nuestra primera Navidad juntos.\n\nQue Dios nos permita compartir muchísimos meses y años más de amor.\n\nTe amoooo, mi Munay hermosa.\n\nCon todo mi amor, tu Nini. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfJwPsF-J5sqDsJen34Rsk_wyfZOeTwg0uQvb7B1t1mJ72TtOonXF50Q&s=10",
+        "pista": "Flores que perduran y chocolatitos para endulzar nuestro aniversario. 💐🍫",
         "enlaces": []
     },
 
@@ -304,11 +304,11 @@ const diasAdviento = [
     {
         "dia": 24,
         "fechaTexto": "24 de diciembre",
-        "titulo": "Nuestra Navidad juntos 🎄❤️",
+        "titulo": "365 días de recuerdos por crear 📔❤️",
         "tipo": "regalo",
-        "mensaje": "Feliz Navidad, mi Munay hermosa. ❤️",
-        "imagenUrl": "",
-        "pista": "",
+        "mensaje": "Feliz Navidad, mi Munay hermosa. 🎄❤️\n\nLlegamos al último día de nuestro calendariito y a nuestra primera Navidad juntos.\n\nEspero que hayas disfrutado cada regalito, cada chocolatito, cada actividad y cada pequeño detalle que preparé para ti durante estos 24 días.\n\nHoy quiero regalarte algo diferente: un álbum que todavía no tiene fotografías, porque sus recuerdos aún están por vivir. 📔📸\n\nQuiero que durante todo el 2027 llenemos sus páginas de paseítos, aventuras, citas, sonrisas, abracitos y todos esos momentos que hacen tan bonita nuestra historia.\n\nHabrá días especiales y otros muy sencillitos, pero todos podrán guardar un pedacito de nuestra vida.\n\nNo te regalo solamente un álbum, sino también mi ilusión de seguir creando recuerdos contigo.\n\nQue el Niño Jesús bendiga nuestro amor, acompañe nuestros pasos y nos permita celebrar muchísimas Navidades más juntos. 🙏🏻❤️\n\nGracias por ser mi Munay, mi princesa y mi amor bonito.\n\nTe amoooo muchísimo.\n\nFeliz primera Navidad juntos.\n\nCon todo mi amor, siempre tu Nini. ❤️",
+        "imagenUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtTGeAseGJuf5med59QwGzw-Hd96Ucvvou3JHL9Ri0S6jWLYQECkvbEQ&s=10",
+        "pista": "Un álbum vacío, un nuevo año y muchísimos recuerdos por vivir contigo. 📔❤️",
         "enlaces": []
     }
 ];
